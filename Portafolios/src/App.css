@@ -1,0 +1,18 @@
+/* App-level styles */
+main {
+  overflow: hidden;
+}
+ 
+.about-container,
+.contact-container,
+.education-container,
+.footer-container,
+.hero-container,
+.learning-container,
+.navibar-container,
+.projects-container,
+.skills-container {
+    max-width: none;  /* Eliminamos el límite fijo */
+    width: 100%;      /* Ocupa el total de la pantalla */
+    padding: 0 5%;    /* Deja un 5% de espacio libre a los lados para que respire */
+}

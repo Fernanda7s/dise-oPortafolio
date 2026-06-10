@@ -1,0 +1,94 @@
+/* Estilos para alinear el Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+}
+
+.nav-container {
+    width: 100%;           /* Ocupa el 100% del ancho de la pantalla */
+    max-width: 100%;       /* Rompe el límite de los 1200px */
+    padding: 16px 4%;      /* Usa porcentajes para los lados (4%), así se pega más al borde */
+    margin: 0;             /* Eliminamos el centrado automático */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    box-sizing: border-box; /* Evita que el padding rompa el ancho de la pantalla */
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    margin-right: auto;    /* Sigue empujando el menú y el CV a la derecha */
+}
+
+.logo-icon {
+    font-weight: bold;
+    color: #db2777; /* Tu color rosa/morado acento */
+    font-size: 20px;
+}
+
+.logo-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+/* Lista de enlaces centrado/derecha */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    margin: 0 32px 0 0; /* Agrega un espacio antes del botón del CV */
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #db2777;
+}
+
+/* Botón de descargar CV */
+.nav-cv-btn {
+    padding: 8px 16px;
+    background-color: #7c3aed; /* Tu color morado */
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.nav-cv-btn:hover {
+    background-color: #6d28d9;
+}
+
+/* Botón Hamburguesa oculto por defecto en computadoras */
+.nav-toggle {
+    display: none;
+}
+
+/* RESPONSIVE: Comportamiento para celulares */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Aquí implementarías tu lógica 'active' para desplegar el menú */
+    }
+    .nav-toggle {
+        display: block; /* Muestra las líneas del menú en móviles */
+    }
+    .nav-cv-btn {
+        display: none; /* Opcional: oculta el botón de CV en pantallas muy pequeñas */
+    }
+}

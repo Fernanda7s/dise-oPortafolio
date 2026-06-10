@@ -1,0 +1,81 @@
+.skills-section {
+    padding: 60px 20px;
+    width: 100%;
+}
+
+.skills-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Forzar a que los 4 bloques se pongan de forma horizontal */
+.skills-grid {
+    display: grid;
+    /* Ajusta automáticamente las columnas dependiendo del espacio */
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px; /* Poco espacio entre los cuadros igual que en la imagen */
+    margin-top: 40px;
+    width: 100%;
+}
+
+/* Los cuadros redondeados con los bordes suaves */
+.skills-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb; /* Un borde gris muy limpio y suave */
+    border-radius: 24px;       /* Bordes muy redondeados como tu diseño */
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+/* Títulos de las categorías (Frontend, Backend, etc.) */
+.category-title {
+    font-size: 16px;
+    color: #1f2937;
+    font-weight: 700;
+    margin: 0 0 24px 0;
+    text-align: center;
+}
+
+/* Contenedor que alinea los iconos de forma horizontal adentro de la tarjeta */
+.icons-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Separación horizontal entre icono e icono */
+    width: 100%;
+}
+
+/* Bloque individual de cada tecnología (Icono + Texto debajo) */
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 45px;
+}
+
+/* Tamaño de los iconos de programación */
+.skill-icon {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+/* Nombre de la tecnología abajo del icono */
+.skill-name {
+    font-size: 12px;
+    color: #4b5563;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Responsive: se adapta perfectamente si se ve desde un celular */
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
